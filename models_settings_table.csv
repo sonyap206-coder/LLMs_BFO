@@ -1,0 +1,9 @@
+run,model,pooling,linkage_method,linkage_metric,order_metric,transformer_layers,hidden_dim,bfo_diameter,torch,transformers,run_time
+EleutherAI_pythia-160m,EleutherAI/pythia-160m,mean,single,euclidean,upper,12,768,9.0,2.15.0,5.17.0,2026-11-29T13:18:24
+EleutherAI_pythia-1b,EleutherAI/pythia-1b,mean,single,euclidean,upper,16,2048,9.0,2.15.0,5.17.0,2026-11-29T13:22:20
+EleutherAI_pythia-410m,EleutherAI/pythia-410m,mean,single,euclidean,upper,24,1024,9.0,2.15.0,5.17.0,2026-11-29T13:20:04
+EleutherAI_pythia-70m,EleutherAI/pythia-70m,mean,single,euclidean,upper,6,512,9.0,2.15.0,5.17.0,2026-11-29T13:15:11
+bert-base-uncased,bert-base-uncased,mean,single,euclidean,upper,12,768,9.0,2.15.0,5.17.0,2026-11-29T13:23:54
+bert-large-uncased,bert-large-uncased,mean,single,euclidean,upper,24,1024,9.0,2.15.0,5.17.0,2026-11-29T13:25:16
+gpt2,gpt2,mean,single,euclidean,upper,12,768,9.0,2.15.0,5.17.0,2026-11-29T13:26:57
+roberta-base,roberta-base,mean,single,euclidean,upper,12,768,9.0,2.15.0,5.17.0,2026-11-29T13:26:14

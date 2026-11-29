@@ -1,0 +1,42 @@
+{
+  "model": "EleutherAI/pythia-70m",
+  "pooling": "mean",
+  "special_tokens_added": false,
+  "max_tokens": 512,
+  "linkage_method": "single",
+  "linkage_metric": "euclidean",
+  "order_metric": "upper",
+  "owl_file": "bfo-core.owl",
+  "bfo_nodes": 36,
+  "bfo_diameter": 9.0,
+  "n_hidden_states": 7,
+  "n_transformer_layers": 6,
+  "hidden_dim": 512,
+  "modes": [
+    "label",
+    "definition",
+    "example",
+    "example_noasfor"
+  ],
+  "classes_per_mode": {
+    "label": 36,
+    "definition": 36,
+    "example": 36,
+    "example_noasfor": 31
+  },
+  "embeddings_source": {
+    "label": "loaded from saved file",
+    "definition": "loaded from saved file",
+    "example": "loaded from saved file",
+    "example_noasfor": "loaded from saved file"
+  },
+  "libraries": {
+    "torch": "2.15.0",
+    "transformers": "5.17.0",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "rdflib": "7.6.0"
+  },
+  "run_time": "2026-11-29T13:15:11"
+}
